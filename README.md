@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Chieh-Yu (Aasta)</h1>
+<h1 align="center">Hi 👋, I'm Aasta</h1>
 
 - 🤖 I am a MRSD student at Carnegie Mellon University and a Robotics Engineer from Taiwan, deeply passionate about autonomous localization, planning, and intelligent mobility.</h3>
 
